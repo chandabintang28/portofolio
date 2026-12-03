@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Chanda Bintang</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <div class="logo">MY<span>PORTFOLIO</span></div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-text">
+            <h4>WELCOME TO MY PORTFOLIO</h4>
+
+            <h1>Halo, Saya <span>Chanda Bintang</span></h1>
+
+            <p>
+                Saya adalah mahasiswa Informatika yang memiliki ketertarikan
+                dalam dunia teknologi, pengembangan aplikasi, desain UI/UX,
+                dan pembuatan website. Saya senang belajar hal baru dan
+                mengembangkan kreativitas melalui teknologi.
+            </p>
+
+            <a href="#projects" class="btn">Lihat Portofolio</a>
+        </div>
+
+        <!-- FOTO PROFIL -->
+        <div class="home-photo-editor">
+
+            <div class="home-image" id="profile-picture">
+                <span>👩🏻‍💻</span>
+                <img id="profile-photo" alt="Foto profil Chanda Bintang">
+            </div>
+
+            <label class="btn photo-upload" for="profile-photo-input">
+                Ganti Foto Profil
+            </label>
+
+            <input
+                type="file"
+                id="profile-photo-input"
+                accept="image/*"
+                hidden
+            >
+
+            <button class="photo-reset" id="reset-profile-photo">
+                Kembalikan Ikon
+            </button>
+
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Kenali saya lebih dekat</p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                Halo! Nama saya Chanda Bintang Pinkar. Saya merupakan
+                mahasiswa Program Studi Informatika di Universitas
+                Satya Terra Bhinneka dengan NIM 2403310792.
+
+                Saya memiliki minat dalam bidang teknologi informasi,
+                khususnya pembuatan aplikasi mobile, website, dan desain
+                antarmuka. Saya terus berusaha meningkatkan kemampuan,
+                menambah pengalaman, serta mengembangkan ide-ide kreatif
+                agar dapat menghasilkan karya yang bermanfaat.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <div class="section-title">
+            <h2>My Skills</h2>
+            <p>Keahlian yang saya pelajari</p>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="icon">💻</div>
+                <h3>HTML & CSS</h3>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📱</div>
+                <h3>Flutter</h3>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎨</div>
+                <h3>UI/UX Design</h3>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🧠</div>
+                <h3>Problem Solving</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <p>Beberapa proyek yang pernah saya buat</p>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">📱</div>
+                <h3>Aplikasi Profil Mahasiswa</h3>
+                <p>
+                    Aplikasi mobile berbasis Flutter yang menampilkan
+                    profil mahasiswa, portofolio, dan jadwal kegiatan.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Website Portofolio</h3>
+                <p>
+                    Website sederhana untuk menampilkan profil pribadi,
+                    keahlian, pengalaman, dan hasil proyek.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📷</div>
+                <h3>Aplikasi Absensi QR Code</h3>
+                <p>
+                    Konsep aplikasi absensi Android menggunakan QR Code
+                    untuk memudahkan proses pencatatan kehadiran.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>Contact Me</h2>
+            <p>Hubungi saya melalui media sosial</p>
+        </div>
+
+        <p>
+            Terima kasih telah mengunjungi website portofolio saya.
+            Mari terhubung dan berbagi ide!
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:EMAILKAMU@gmail.com">
+                📧 Email
+            </a>
+
+            <a href="https://github.com/USERNAMEKAMU"
+               target="_blank"
+               rel="noopener noreferrer">
+                💻 GitHub
+            </a>
+
+            <a href="https://www.instagram.com/USERNAMEKAMU/"
+               target="_blank"
+               rel="noopener noreferrer">
+                📷 Instagram
+            </a>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Chanda Bintang Pinkar |
+            Website Portofolio
+        </p>
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
